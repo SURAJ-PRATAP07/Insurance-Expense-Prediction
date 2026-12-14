@@ -169,4 +169,4 @@ insurance-expense-prediction-ml/
 
 ## Author
 
-**Kratika Singh**
+*SURAJ PRATAP*
