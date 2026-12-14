@@ -12,7 +12,7 @@ https://insurance-expense-prediction-ml-zrbzm6yegappz8sgd8mabtd.streamlit.app/
 
 ### GitHub Repository
 
-https://github.com/KratikaSingh12/insurance-expense-prediction-ml
+https://github.com/SURAJ-PRATAP07/Insurance-Expense-Prediction
 
 ---
 
